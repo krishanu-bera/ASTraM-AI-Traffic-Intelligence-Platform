@@ -1,0 +1,6 @@
+{
+  "name": "congestion_severity",
+  "derived": true,
+  "problem_type": "classification",
+  "reason": "No explicit congestion column exists, so severity is derived from road closure requirement, operational priority, high-impact event keywords, active event status, event duration."
+}

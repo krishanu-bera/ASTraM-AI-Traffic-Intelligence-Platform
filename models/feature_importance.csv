@@ -1,0 +1,1059 @@
+feature,importance
+num__historical_avg_congestion_by_address,0.5617257701986529
+num__month,0.0954733458229978
+cat__crowd_size_bucket_small,0.04671793644568566
+cat__crowd_size_bucket_medium,0.04043718930229151
+cat__zone_Central Zone 2,0.03316141068885435
+num__historical_avg_congestion_by_junction,0.03246185072955759
+cat__event_cause_vehicle_breakdown,0.03099761125102631
+num__traffic_density_indicator,0.02396161841652247
+cat__junction_MekhriCircle,0.022615107622149053
+cat__status_active,0.01963215105341179
+cat__event_cause_water_logging,0.019526064232670923
+cat__veh_no_FKN00GL0784,0.015414588114589184
+cat__crowd_size_bucket_large,0.015356789153719437
+cat__event_cause_accident,0.004950912445028667
+num__endlatitude,0.0049478225365823195
+num__historical_avg_congestion_by_corridor,0.004784590027900174
+cat__event_cause_congestion,0.0030134552804762407
+cat__veh_no_infrequent_sklearn,0.001838160440263893
+cat__start_datetime_2024-01-16 23:18:15.118206+00,0.0014287726642045091
+num__requires_road_closure,0.0012205783202196914
+cat__zone_North Zone 2,0.0012159552633826574
+cat__kgid_FKKG000424,0.0010325108117312306
+cat__kgid_FKKG000893,0.001026513845271001
+cat__event_cause_construction,0.000983379509079537
+num__longitude,0.0009566757970794541
+cat__kgid_FKKG000745,0.0008554909813055823
+num__endlongitude,0.0008201383918837172
+num__event_spatial_span_km,0.0007721480247365157
+num__event_duration_hours,0.0007267773951616426
+cat__kgid_FKKG001144,0.0005989737671558239
+cat__address_infrequent_sklearn,0.0005806546671881732
+cat__kgid_FKKG000099,0.0005606659656729011
+num__historical_avg_congestion_by_police_station,0.0005602738620221052
+cat__police_station_Hulimavu,0.00048615686632362315
+cat__gba_identifier_Bengaluru Central Corporation,0.00045251294092577503
+num__weekday,0.0004032381538543049
+cat__junction_SatteliteBusStandJunc,0.0003915502250732463
+"cat__address_2nd Cross Road, MTB Area, Jayanagar, Bengaluru, Karnataka. Pin-560041 (India)",0.0003659544582860677
+"cat__address_Bannerghatta Main Road, Dawoodi Bohra Colony, Gottigere, Bengaluru, Karnataka. Pin-560083 (India)",0.0003495305584580666
+"cat__address_Jayamahal Main Road, Enayathulla Mehkri Circle, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",0.0003429214865681457
+cat__event_cause_others,0.00031829201234468666
+"cat__address_Hennur Main Road, Geddalahalli, Bengaluru, Karnataka. Pin-560077 (India)",0.00030801497664402304
+"cat__address_Sankey Road, RV Layout, Seshadripuram, Bengaluru, Karnataka. Pin-560020 (India)",0.00029101558645151354
+cat__corridor_IRR(Thanisandra road),0.0002777986691069207
+cat__corridor_Tumkur Road,0.00023137824431789224
+cat__end_datetime_2024-03-03 20:05:46+00,0.00022398765131284094
+num__historical_avg_congestion_by_zone,0.00022387673458628714
+cat__event_cause_tree_fall,0.00019949547768578833
+"cat__address_Seegehalli Main Road, Sri Manjunatha Layout, KR Puram, Bengaluru, Karnataka. Pin-560049 (India)",0.0001975828525924025
+cat__corridor_Mysore Road,0.00019410662372526755
+cat__kgid_FKKG000107,0.00019232187404950174
+"cat__address_Dr TCM Royan Road, Cottonpet Circle, Cottonpete, Bengaluru, Karnataka. Pin-560053 (India)",0.0001800811202572714
+cat__priority_High,0.0001753930792739657
+cat__event_cause_pot_holes,0.00016660266626352177
+cat__kgid_FKKG000055,0.00015074582607594984
+num__latitude,0.0001440257267670709
+cat__gba_identifier_Bengaluru North Corporation,0.00014200854396623542
+"cat__address_Bellary Road, Dena Bank Colony, Ganga Nagar, Bengaluru, Karnataka. Pin-560032 (India)",0.00013863850935658315
+"cat__address_MBT Road, Munivenkatappa Layout, Nagavara, Bengaluru, Karnataka. Pin-560045 (India)",0.00013681116482552817
+"cat__address_Bellary Road, Enayathulla Mehkri Circle, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",0.00013594376472512017
+"cat__address_Mumbai Bengaluru Highway, Namma Metro Circle, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",0.00013323806663364927
+"cat__address_Outer Ring Road, Abdul Patel Syed Layout, Bhoopasandra, RMV Stage 2, Bengaluru, Karnataka. Pin-560094 (India)",0.00012517917797703727
+cat__police_station_No Police Station,0.0001242065469492444
+"cat__address_Bannerghatta Main Road, Bilekahalli Junction, Bilekahalli, Bengaluru, Karnataka. Pin-560076 (India)",0.00010884473857819425
+cat__closed_datetime_infrequent_sklearn,0.00010881145235142238
+cat__closed_datetime_2023-11-09 22:48:37.836256+00,0.00010209970275799452
+"cat__address_Varthur Main Road, Dr BR Ambedkar Circle, Varthur Marattahalli, Bengaluru, Karnataka. Pin-560087 (India)",0.00010020997478781822
+cat__police_station_K.R. Pura,9.790752220070723e-05
+"cat__address_100 Feet Road, Kanteerava Studio Circle, Bengaluru, Karnataka. Pin-560096 (India)",9.411809187953704e-05
+cat__kgid_FKKG000359,9.337712671078886e-05
+cat__kgid_FKKG000663,9.240041136141113e-05
+"cat__address_KR Market Road, Maruthi Nagar, Bapuji Nagar, Bengaluru, Karnataka. Pin-560026 (India)",8.47903237178047e-05
+num__event_hour,7.991221231113744e-05
+"cat__address_Mumbai Bengaluru Highway, T Dasarahalli, Bengaluru, Karnataka. Pin-560057 (India)",7.897520633078599e-05
+cat__status_closed,7.270734308000185e-05
+cat__junction_MotherTeressaCircle,6.943263440654755e-05
+cat__kgid_FKKG000337,6.75532632628573e-05
+cat__event_cause_procession,6.305411268205693e-05
+cat__junction_SubedarChatramRd near SheshadripuramPS,6.116948166271794e-05
+"cat__address_Dr Ambedkar Road, Krishna Rajendra Circle, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",6.019414850907311e-05
+cat__kgid_FKKG001017,5.920696863730486e-05
+cat__kgid_FKKG000542,5.058331403200461e-05
+cat__kgid_FKKG000273,4.931942606733631e-05
+cat__kgid_FKKG000292,4.8507559389134326e-05
+cat__kgid_FKKG000546,4.511005775446296e-05
+"cat__address_Magadi Road, Magadi Road Area, Bengaluru, Karnataka. Pin-560023 (India)",4.493285987424088e-05
+cat__kgid_FKKG000353,4.435854232277422e-05
+cat__kgid_FKKG000365,4.395664723144493e-05
+cat__kgid_FKKG000008,4.302973233938075e-05
+"cat__address_Sri B Gangaiah Road, Star Circle, Rajaji Nagar, Bengaluru, Karnataka. Pin-560010 (India)",4.1828770247394234e-05
+"cat__address_MBT Road, HBR Layout, Bengaluru, Karnataka. Pin-560043 (India)",4.1076649184085006e-05
+cat__veh_type_private_car,3.946794365616661e-05
+cat__event_duration_bucket_short,3.7807329953424174e-05
+"cat__address_Mumbai Bengaluru Highway, Aparna Elina, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",3.7556127651466875e-05
+num__weekend_flag,3.599940030935783e-05
+cat__police_station_Halasuru Gate,3.59646063327724e-05
+"cat__address_Richmond Road, Mother Teresa Circle, Nilsandra, Bengaluru, Karnataka. Pin-560025 (India)",3.549406307507348e-05
+cat__kgid_FKKG000030,3.44743217695079e-05
+cat__junction_WilsonGarden12thCrossJunc,3.441431254959132e-05
+cat__junction_EliteJunc,3.331124410251646e-05
+cat__kgid_FKKG000016,3.330811473474746e-05
+cat__event_type_unplanned,3.292066963011752e-05
+cat__kgid_FKKG000513,3.1871533113922826e-05
+cat__kgid_FKKG000740,1.9429781622069768e-05
+cat__kgid_FKKG000007,1.9015878087847886e-05
+cat__kgid_infrequent_sklearn,1.853789492965891e-05
+num__age_of_truck,9.27318472870313e-06
+cat__corridor_Non-corridor,3.102115586435541e-06
+num__peak_hour_flag,2.0905906437693257e-06
+"cat__address_Bellary Road, Gunatha Vihar, Ganga Nagar, Bengaluru, Karnataka. Pin-560006 (India)",0.0
+"cat__address_Bellary Road, HGH Layout, Ganga Nagar, Bengaluru, Karnataka. Pin-560032 (India)",0.0
+"cat__address_Bellary Road, IAH and VB Quarters, UAS Campus, Hebbal, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+"cat__address_Bellary Road, Kogilu Cross Junction, Palanahalli, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Krishnaja Avenue, Maruthi Nagar, Palanahalli, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, L&T Tech Park, Byatarayanapura, Bengaluru, Karnataka. Pin-560092 (India)",0.0
+"cat__address_Bellary Road, Laxmaiah Block, Ganga Nagar, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+"cat__address_Bellary Road, Legacy Cirocco, Jakkuru, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Muneshwara Nagar, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, North Gate Office Park Phase 3, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Park View Layout, Byatarayanapura, Bengaluru, Karnataka. Pin-560092 (India)",0.0
+"cat__address_Bellary Road, RMZ Galleria Residences, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Raitarasanthe, Nehru Nagar, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Vinayaka Nagar, Hebbal, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+"cat__address_Bellary Road, Vista Pixel, Jakkuru Layout, Jakkuru, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Yelahanka Bypass Junction, Jakkuru, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bengaluru Bellary Road, Bharthi Nagar, Hunasamaranahalli, Bengaluru, Karnataka. Pin-562157 (India)",0.0
+"cat__address_Bengaluru Bellary Road, Ecopolis, Yelahanka, Bengaluru, Karnataka. Pin-560063 (India)",0.0
+"cat__address_Bengaluru Bellary Road, Hunasamaranahalli, Bengaluru, Karnataka. Pin-562157 (India)",0.0
+"cat__address_Bengaluru Bellary Road, Meenakunte, Bengaluru, Karnataka. Pin-562157 (India)",0.0
+"cat__address_Bhashyam Main Road, Sangolli Rayanna Circle, Majestic, Bengaluru, Karnataka. Pin-560023 (India)",0.0
+"cat__address_Binny Mill Main Road, Railway Quarters, Subhash Nagar, Sevashrama, Bengaluru, Karnataka. Pin-560023 (India)",0.0
+"cat__address_CV Raman Road, CNR Rao Circle, Indian Institute of Science, Bengaluru, Karnataka. Pin-560012 (India)",0.0
+"cat__address_CV Raman Road, Embassy Heritage Apartment, Malleshwaram West, Bengaluru, Karnataka. Pin-560055 (India)",0.0
+"cat__address_CV Raman Road, Indian Institute of Science, Bengaluru, Karnataka. Pin-560012 (India)",0.0
+"cat__address_CV Raman Road, SBD Township Sector B, BHEL Township, Malleshwaram West, Bengaluru, Karnataka. Pin-560055 (India)",0.0
+"cat__address_CV Raman Road, Salarpuria Satva Luxuria, Malleshwaram West, Bengaluru, Karnataka. Pin-560055 (India)",0.0
+"cat__address_CV Raman Road, Samvidhana Circle, Malleshwaram West, Bengaluru, Karnataka. Pin-560055 (India)",0.0
+"cat__address_Chord Road, World Trade Centre, Brigade Gateway, Malleshwaram West, Bengaluru, Karnataka. Pin-560055 (India)",0.0
+"cat__address_Cubbon Road, Police Thimmaiah Circle, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Cubbon Road, Shivaji Nagar Intersection Junction, Shivaji Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Cubbon Road, Tyagi Henagalavarayan Junction, Sivanchetti Gardens, Bengaluru, Karnataka. Pin-560042 (India)",0.0
+"cat__address_DLF Town Road, Avani Shringeri Nagar, Devarachikannahalli, Bengaluru, Karnataka. Pin-560076 (India)",0.0
+"cat__address_Da Ra Bendre Road, Block 1R, Rajaji Nagar, Bengaluru, Karnataka. Pin-560010 (India)",0.0
+"cat__address_Dayanand Sagar College Road, Teachers Colony, Stage 1, Kumaraswamy Layout, Bengaluru, Karnataka. Pin-560078 (India)",0.0
+"cat__address_Devanahalli Bypass, Sri Kanakadasa Circle, Devanahalli, Karnataka. Pin-562110 (India)",0.0
+"cat__address_Dhanvanthri Road, Ayurvedic Hospital Junction, Gandhi Nagar, Bengaluru, Karnataka. Pin-560009 (India)",0.0
+"cat__address_District Office Road, Police Corner Junction, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Doddaballapur Main Road, East Colony, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Domlur Inner Ring Road, Block 2, Koramangala, Bengaluru, Karnataka. Pin-560068 (India)",0.0
+"cat__address_Domlur Inner Ring Road, Srinivagilu Junction, Agaram, Bengaluru, Karnataka. Pin-560007 (India)",0.0
+"cat__address_Dr Ambedkar Road, Police Thimmaiah Circle, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Dr Rajkumar Puniya Bhoomi Road, Banashankari Stage 3, Bengaluru, Karnataka. Pin-560085 (India)",0.0
+"cat__address_Dr Rajkumar Puniya Bhoomi Road, Bhawani Nagar, Banashankari Stage 2, Bengaluru, Karnataka. Pin-560070 (India)",0.0
+"cat__address_Dr Rajkumar Puniya Bhoomi Road, Block 6, Banashankari Stage 3, Bengaluru, Karnataka. Pin-560085 (India)",0.0
+"cat__address_Dr Rajkumar Puniya Bhoomi Road, Gorguntepalya Junction, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Dr Rajkumar Puniya Bhoomi Road, Radiant Karel, Pantarapalya, Bengaluru, Karnataka. Pin-560039 (India)",0.0
+"cat__address_Dr Rajkumar Puniya Bhoomi Road, Sumnahalli Junction, Kamakshipalya, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Electronics City Flyover, Bommanahalli Circle, Bommanahalli, Bengaluru, Karnataka. Pin-560068 (India)",0.0
+"cat__address_Field Marshal KM Cariappa Road, Brigade Road Junction, Ashok Nagar, Bengaluru, Karnataka. Pin-560025 (India)",0.0
+"cat__address_G Narayana Kumar Road, Asthagrama New Extension, Kamakshipalya, Bengaluru, Karnataka. Pin-560079 (India)",0.0
+"cat__address_G Narayana Kumar Road, Jai Maniurao Circle, Vijaya Nagar, Bengaluru, Karnataka. Pin-560040 (India)",0.0
+"cat__address_G Narayana Kumar Road, Soundarya Kamakshi, Karekallu, Kamakshipalya, Bengaluru, Karnataka. Pin-560079 (India)",0.0
+"cat__address_HAL Airport Road, Manjunatha Nagar, Marathahalli, Bengaluru, Karnataka. Pin-560037 (India)",0.0
+"cat__address_Hebbal Flyover, Hebbal Junction, Hebbal, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+"cat__address_Hennur Main Road, K Narayanpura Cross, Kothnur Narayanapura, Bengaluru, Karnataka. Pin-560077 (India)",0.0
+"cat__address_Hennur Main Road, Skyline Retreat, Vaddrapalya, Hennuru, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_Hennuru Road, Skyline Retreat, Vaddrapalya, Hennuru, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_Hosur Road, Arepanahalli, Wilson Garden, Bengaluru, Karnataka. Pin-560027 (India)",0.0
+"cat__address_Hosur Road, Block 2, Koramangala, Bengaluru, Karnataka. Pin-560068 (India)",0.0
+"cat__address_Hosur Road, Channakeshava Nagar, Singasandra, Bengaluru, Karnataka. Pin-560100 (India)",0.0
+"cat__address_Hosur Road, Krimson Square, Muneshwara Nagar, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",0.0
+"cat__address_Hosur Road, Market Square Value Mall, Block 2, Koramangala, Bengaluru, Karnataka. Pin-560034 (India)",0.0
+"cat__address_Hosur Road, Muneshwara Nagar, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",0.0
+"cat__address_Hosur Road, NIMHANS Junction, NIMHANS, Bengaluru, Karnataka. Pin-560029 (India)",0.0
+"cat__address_Hosur Road, NR Trident Tech Park, Sector 6, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",0.0
+"cat__address_Hosur Road, Police Quarters, B&C Colony, Shanti Nagar, Bengaluru, Karnataka. Pin-560025 (India)",0.0
+"cat__address_Hosur Road, Pramuk Aqua Heights, Electronic City, Bengaluru, Karnataka. Pin-560100 (India)",0.0
+"cat__address_Hosur Road, Salarpuria Sattva Alexandria Tech Park, Veerasandra Industrial Area, Bengaluru, Karnataka. Pin-560100 (India)",0.0
+"cat__address_Hosur Road, Sarjapur Road Check Post Junction, Koramangala, Bengaluru, Karnataka. Pin-560034 (India)",0.0
+"cat__address_Hosur Road, Sir Mirza Ismail Nagar, Richmond Town, Bengaluru, Karnataka. Pin-560025 (India)",0.0
+"cat__address_Hosur Road, Vivekananda Circle, Bommanahalli, Bengaluru, Karnataka. Pin-560068 (India)",0.0
+"cat__address_I Life Road, Vajram Onyx, Devara Beesana Halli, Bengaluru, Karnataka. Pin-560103 (India)",0.0
+"cat__address_Infantry Road, Income Tax Colony, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Jakkur Main Road, Raitarasanthe, Nehru Nagar, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Jayamahal Main Road, Joynagar, Jayamahal, Bengaluru, Karnataka. Pin-560006 (India)",0.0
+"cat__address_Jayamahal Main Road, Munireddypalya, JC Nagar, Bengaluru, Karnataka. Pin-560006 (India)",0.0
+"cat__address_Kankanagar Main Road, Lawrence Layout, Nagavara, Bengaluru, Karnataka. Pin-560045 (India)",0.0
+"cat__address_Kasturba Road, Bagamane Pallavi Tower, Sampangiram Nagar, Bengaluru, Karnataka. Pin-560027 (India)",0.0
+"cat__address_Kasturba Road, Mahatma Gandhi Circle, Shivaji Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Kempapura Main Road, Esteem Mall, Hebbal Kempapura, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+"cat__address_Kempegowda Road, Kempe Gowda Circle, Gandhi Nagar, Bengaluru, Karnataka. Pin-560009 (India)",0.0
+"cat__address_Kempegowda Road, Skyline Retreat, Vaddrapalya, Hennuru, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_Kengeri Main Road, Jnana Bharathi, Bengaluru, Karnataka. Pin-560056 (India)",0.0
+"cat__address_Kengeri Main Road, Kengunte Circle, Bengaluru, Karnataka. Pin-560056 (India)",0.0
+"cat__address_Kudlu Road, Cadenza, Garvebhavi Palya, Bengaluru, Karnataka. Pin-560068 (India)",0.0
+"cat__address_Kumar Krupa Road, Make In India Circle, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Kuvempu Underpass, BEL Circle, Jalahalli, Bengaluru, Karnataka. Pin-560013 (India)",0.0
+"cat__address_Lalbagh Main Road, Lalbagh Main Gate Junction, Wilson Garden, Bengaluru, Karnataka. Pin-560027 (India)",0.0
+"cat__address_Loop Road, C Ranga Swamy Circle, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_MBT Road, AK Colony, Munivenkatappa Layout, Nagavara, Bengaluru, Karnataka. Pin-560045 (India)",0.0
+"cat__address_MBT Road, Amanikere, Hebbal, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+"cat__address_MBT Road, Block 4 Stage 1, HBR Layout, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_MBT Road, Block 5 Stage 1, HBR Layout, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_MBT Road, Devasandra Junction, KR Puram, Bengaluru, Karnataka. Pin-560036 (India)",0.0
+"cat__address_MBT Road, Ebisu Tech Park, Nagavara, Bengaluru, Karnataka. Pin-560045 (India)",0.0
+"cat__address_MBT Road, Grace Town, HBR Layout, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_MBT Road, Hanging Gardens, Nagavara, Bengaluru, Karnataka. Pin-560045 (India)",0.0
+"cat__address_MBT Road, KR Puram Extension, Bengaluru, Karnataka. Pin-560036 (India)",0.0
+"cat__address_MBT Road, KV Muniyappa Layout, KR Puram, Bengaluru, Karnataka. Pin-560036 (India)",0.0
+"cat__address_MBT Road, Nagawara Junction, HBR Layout, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_MBT Road, Narayana Swami Layout, Veeranapalya Village, Nagavara, Bengaluru, Karnataka. Pin-560045 (India)",0.0
+"cat__address_MBT Road, Peddanna Reddy Layout, Ashirwad Colony, Horamavu, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_MBT Road, SNN Clermont, Hebbal Kempapura, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+"cat__address_MBT Road, Sri Ram Layout, Battarahalli, KR Puram, Bengaluru, Karnataka. Pin-560049 (India)",0.0
+"cat__address_MBT Road, Vijaya Bank Colony, Banaswadi, Bengaluru, Karnataka. Pin-560043 (India)",0.0
+"cat__address_MBT Road, YSM Layout, KR Puram, Bengaluru, Karnataka. Pin-560036 (India)",0.0
+"cat__address_MBT Road, Zero Tolerance Junction, KR Puram, Bengaluru, Karnataka. Pin-560049 (India)",0.0
+"cat__address_Madiwala Market Street, Market Square Value Mall, Block 2, Koramangala, Bengaluru, Karnataka. Pin-560034 (India)",0.0
+"cat__address_Madiwala Underpass, Madiwala Junction, Madivala, Bengaluru, Karnataka. Pin-560068 (India)",0.0
+"cat__address_Magadi Main Road, ASB Industrial Layout, Sunkadakatte, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, BM Shankarappa Industrial Estate, Sunkadakatte, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, Dodda Gollarahatti, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, Hanumantharayan Palya, Sunkadakatte, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, Janapriya Bharat Enclave, Sri Venkateshwara Industrial Estate, Sunkadakatte, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, Kempaiah Estate, Kamakshipalya, Bengaluru, Karnataka. Pin-560079 (India)",0.0
+"cat__address_Magadi Main Road, Muthuraya Swamy Extension, Sunkadakatte, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, Pattanagere Nagar, Sunkadakatte, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, Srigandakavulu Junction, Kamakshipalya, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, Sumnahalli Junction, Kamakshipalya, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Magadi Main Road, Sunkadakatte, Bengaluru, Karnataka. Pin-560091 (India)",0.0
+"cat__address_Mahatma Gandhi Road, Anil Kumble Chowk, Shivaji Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Millers Road, Chavundaraya Circle, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Mission Road, Ashirwadam Junction, Shanti Nagar, Bengaluru, Karnataka. Pin-560027 (India)",0.0
+"cat__address_Model Road, Kumbaragundi, Kalasipalyam, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Model Road, Town Hall Junction, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Alur Village, Bengaluru, Karnataka. Pin-562162 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Bagalagunte, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Bynapalya, Madanaiyakanahalli, Bengaluru, Karnataka. Pin-562162 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Cardinal One, Industrial Suburb, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Dasanapura, Bengaluru, Karnataka. Pin-562162 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Godrej Tiara, Yeshwanthpur Suburb Stage 2, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Gorguntepalya Junction, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Hesaragatta Cross Junction, T Dasarahalli, Bengaluru, Karnataka. Pin-560057 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Hesarughatta, T Dasarahalli, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Jalahalli Cross Junction, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Krishna Gowda Layout, T Dasarahalli, Bengaluru, Karnataka. Pin-560057 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Madanaiyakanahalli, Bengaluru, Karnataka. Pin-562162 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Madavara, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Makali, Bengaluru, Karnataka. Pin-562162 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Nadaprabhu Kempegowda Circle, Madanaiyakanahalli, Bengaluru, Karnataka. Pin-562162 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Nagasandra, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Nelakadirena Halli, T Dasarahalli, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Netaji Nagar, T Dasarahalli, Bengaluru, Karnataka. Pin-560057 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Prestige Jindal City, Chikkabidarakallu, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Rajadhani Layout, Adakamaranahalli, Bengaluru, Karnataka. Pin-562162 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Ramana Joythi Apartment, Yeshwanthpur Suburb Stage 2, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Sattva Opus, T Dasarahalli, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Sobha Garrison, Nagasandra, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Sri Vijayamaruthi Circle, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, The Edge, Nagasandra, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, Vivekanand Nagar, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",0.0
+"cat__address_Mumbai Bengaluru Highway, WTC Annexe, Malleshwaram West, Bengaluru, Karnataka. Pin-560055 (India)",0.0
+"cat__address_Museum Road, Professor Asirvadam Circle, Richmond Town, Bengaluru, Karnataka. Pin-560025 (India)",0.0
+"cat__address_Museum Road, Shoolay Circle, Nilsandra, Bengaluru, Karnataka. Pin-560025 (India)",0.0
+"cat__address_Muthsandra Main Road, KSRTC Travel House Junction, Varthur Marattahalli, Bengaluru, Karnataka. Pin-560087 (India)",0.0
+"cat__address_Mysore Road, AR Compound, Chamarajpet, Bengaluru, Karnataka. Pin-560018 (India)",0.0
+"cat__address_Mysore Road, BR Pura, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, BWSSB Quarters, Nayandahalli, Bengaluru, Karnataka. Pin-560039 (India)",0.0
+"cat__address_Mysore Road, Bengaluru Body Builders Junction, New Timber Yard Layout, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, Chanda Nagar, Sultanpete, Bengaluru, Karnataka. Pin-560053 (India)",0.0
+"cat__address_Mysore Road, Corporation Layout, Kasturba Nagar, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, Deepanjali Nagar, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, Dr Ambedkar Nagar, Nayandahalli, Bengaluru, Karnataka. Pin-560039 (India)",0.0
+"cat__address_Mysore Road, Hosaguddadahalli, New Guddadahalli, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, Iyannashetty Layout, New Timber Yard Layout, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, KIMCO Junction, Deepanjali Nagar, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, Mariyamma Layout, JJR Nagar South, Bengaluru, Karnataka. Pin-560018 (India)",0.0
+"cat__address_Mysore Road, Navami Landmark, Bangalore University, Jnana Bharathi, Bengaluru, Karnataka. Pin-560056 (India)",0.0
+"cat__address_Mysore Road, Nayandahalli, Bengaluru, Karnataka. Pin-560039 (India)",0.0
+"cat__address_Mysore Road, PMM Compound, Old Guddadahalli, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, Radiant Karel, Pantarapalya, Bengaluru, Karnataka. Pin-560039 (India)",0.0
+"cat__address_Mysore Road, Rajarajeshwari Junction, Nayandahalli, Bengaluru, Karnataka. Pin-560039 (India)",0.0
+"cat__address_Mysore Road, Satellite Bus Stand Junction, New Timber Yard Layout, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_Mysore Road, Valmiki Nagar, Bengaluru, Karnataka. Pin-560026 (India)",0.0
+"cat__address_NH 275, Halsuru Gate Police Station Junction, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_NICE Road, Madavara, Bengaluru, Karnataka. Pin-560073 (India)",0.0
+"cat__address_Nrupatunga Road, Krishna Rajendra Circle, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Nrupatunga Road, Police Corner Junction, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Old Airport Road, Agaram, Bengaluru, Karnataka. Pin-560007 (India)",0.0
+"cat__address_Old Airport Road, Golden Jubilee Complex, Agaram, Bengaluru, Karnataka. Pin-560007 (India)",0.0
+"cat__address_Old Airport Road, Nanavali Dargah, Agaram, Bengaluru, Karnataka. Pin-560007 (India)",0.0
+"cat__address_Old Airport Road, Thimma Reddy Layout, Murugeshpalya, Bengaluru, Karnataka. Pin-560017 (India)",0.0
+"cat__address_Old Madras Road, Aveda Meta, Binnamangala, Indiranagar, Bengaluru, Karnataka. Pin-560038 (India)",0.0
+"cat__address_Old Madras Road, BDA Complex, Indiranagar, Bengaluru, Karnataka. Pin-560038 (India)",0.0
+"cat__address_Old Madras Road, Big Bazaar Junction, CV Raman Nagar, Bengaluru, Karnataka. Pin-560093 (India)",0.0
+"cat__address_Old Madras Road, Byappanahalli Junction, Baiyappanahalli, Bengaluru, Karnataka. Pin-560038 (India)",0.0
+"cat__address_Old Madras Road, Gopalan Signature Mall, Nagavara Palya, CV Raman Nagar, Bengaluru, Karnataka. Pin-560093 (India)",0.0
+"cat__address_Old Madras Road, Illpaythope, Bengaluru, Karnataka. Pin-560008 (India)",0.0
+"cat__address_Old Madras Road, New Binnamangla, Indiranagar, Bengaluru, Karnataka. Pin-560038 (India)",0.0
+"cat__address_Old Madras Road, Officers Enclave, CV Raman Nagar, Bengaluru, Karnataka. Pin-560093 (India)",0.0
+"cat__address_Old Madras Road, Ramayya Circle, Halasuru, Bengaluru, Karnataka. Pin-560008 (India)",0.0
+"cat__address_Old Madras Road, Royal Heritage, Pai Layout, Mahadevapura, Bengaluru, Karnataka. Pin-560016 (India)",0.0
+"cat__address_Old Madras Road, Salarpuria Sattva, Rajanna Colony, CV Raman Nagar, Bengaluru, Karnataka. Pin-560093 (India)",0.0
+"cat__address_Old Madras Road, Skyline Atlantis Apartment, Pai Layout, Mahadevapura, Bengaluru, Karnataka. Pin-560016 (India)",0.0
+"cat__address_Old Madras Road, Tamarikannan Junction, Halasuru, Bengaluru, Karnataka. Pin-560008 (India)",0.0
+"cat__address_Old Mysore Road, Okalipuram Junction, Sevashrama, Bengaluru, Karnataka. Pin-560023 (India)",0.0
+"cat__address_Old Mysore Road, Platform Road Junction, Sevashrama, Bengaluru, Karnataka. Pin-560023 (India)",0.0
+"cat__address_Outer Ring Road, Bahubali Nagar, Jalahalli, Bengaluru, Karnataka. Pin-560013 (India)",0.0
+"cat__address_Outer Ring Road, CQAE Staff Quarters, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Outer Ring Road, Dr APJ Abdul Kalam Enclave, Marathahalli, Bengaluru, Karnataka. Pin-560037 (India)",0.0
+"cat__address_Outer Ring Road, Jain Heights Revanta, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Outer Ring Road, Karthik Nagar, Marathahalli, Bengaluru, Karnataka. Pin-560037 (India)",0.0
+"cat__address_Outer Ring Road, Kempalakkamma Layout, Doddanekundi, Bengaluru, Karnataka. Pin-560037 (India)",0.0
+"cat__address_Outer Ring Road, LRDE Employee Housing Colony, Karthik Nagar, Marathahalli, Bengaluru, Karnataka. Pin-560037 (India)",0.0
+"cat__address_Outer Ring Road, RNS Shriniketan, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+"cat__address_Outer Ring Road, Renaissance Reserva, Muthyala Nagar, Bengaluru, Karnataka. Pin-560054 (India)",0.0
+"cat__address_Outer Ring Road, SM Industrial Estate, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",0.0
+"cat__address_Outer Ring Road, Salarpuria Sattva Eminence, Kadubisanahalli, Bengaluru, Karnataka. Pin-560103 (India)",0.0
+"cat__address_Outer Ring Road, Sharadamba Nagar, Jalahalli Village, Jalahalli, Bengaluru, Karnataka. Pin-560013 (India)",0.0
+"cat__address_Outer Ring Road, Sharadamba Nagar, Muthyala Nagar, Bengaluru, Karnataka. Pin-560054 (India)",0.0
+"cat__address_Outer Ring Road, Soulspace Paradigm, Marathahalli Village, Marathahalli, Bengaluru, Karnataka. Pin-560037 (India)",0.0
+"cat__address_Outer Ring Road, Sterling Ascentia, Kariyammana Agrahara, Bengaluru, Karnataka. Pin-560103 (India)",0.0
+"cat__address_Outer Ring Road, Vajram Onyx, Devara Beesana Halli, Bengaluru, Karnataka. Pin-560103 (India)",0.0
+"cat__address_Padmabhushan Dr MC Modi Road, Star Circle, Rajaji Nagar, Bengaluru, Karnataka. Pin-560010 (India)",0.0
+"cat__address_Padmabhushan Dr RK Srikantan Road, VV Giri Colony, Seshadripuram, Bengaluru, Karnataka. Pin-560020 (India)",0.0
+"cat__address_Palace Road, Chalukya Circle, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Palace Road, Dharmaprakash Devarao Shivaram Ubhayaker Circle, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Palace Road, Gandhi Nagar 1, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Palace Road, Karnataka Bhavan Junction, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Palace Road, MD Nanjundaswamy Circle, Rajamahal Guttahalli, Bengaluru, Karnataka. Pin-560003 (India)",0.0
+"cat__address_Palace Road, Mysore Bank Circle, Chickpete, Bengaluru, Karnataka. Pin-560009 (India)",0.0
+"cat__address_Panathur Main Road, Panathur, Bengaluru, Karnataka. Pin-560087 (India)",0.0
+"cat__address_Panathur Main Road, Vandana Tejyesh, Varthur Hobli, Panathur, Bengaluru, Karnataka. Pin-560087 (India)",0.0
+"cat__address_Park House Road, Karnataka Bhavan Junction, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Queens Road, Queens Road Junction, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Queens Road, SG Balekundry Circle, Shivaji Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Raja Ram Mohan Roy Road, Sampangiram Nagar, Bengaluru, Karnataka. Pin-560027 (India)",0.0
+"cat__address_Richmond Road, Shoolay Circle, Nilsandra, Bengaluru, Karnataka. Pin-560025 (India)",0.0
+"cat__address_Richmond Road, Trinity Circle, Ashok Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Sankey Road, Chandravarkar Layout, Jayamahal, Bengaluru, Karnataka. Pin-560020 (India)",0.0
+"cat__address_Sankey Road, Dharmaprakash Devarao Shivaram Ubhayaker Circle, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Sankey Road, MD Nanjundaswamy Circle, Rajamahal Guttahalli, Bengaluru, Karnataka. Pin-560003 (India)",0.0
+"cat__address_Sankey Road, Mahalakshmi Mandir Circle, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",0.0
+"cat__address_Sankey Road, Make In India Circle, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Sankey Road, Rajamahal Guttahalli, Bengaluru, Karnataka. Pin-560003 (India)",0.0
+"cat__address_Sankey Road, The Summit, Abshot Layout, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Sarjapur Marathahalli Road, Koramangala Water Tank Junction, Koramangala, Bengaluru, Karnataka. Pin-560034 (India)",0.0
+"cat__address_Sarjapura Main Road, Dommasandra Anekal Taluka, Bengaluru, Karnataka. Pin-562125 (India)",0.0
+"cat__address_Seshadri Road, Ayurvedic Hospital Junction, Gandhi Nagar, Bengaluru, Karnataka. Pin-560009 (India)",0.0
+"cat__address_Seshadri Road, Gandhi Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Silver Jubilee Park Road, Shoukath Mohalla, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Silver Jubilee Park Road, Thigalarpet, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Sir CV Raman Road, Enayathulla Mehkri Circle, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",0.0
+"cat__address_South End Main Road, East End Circle, Jayanagar, Bengaluru, Karnataka. Pin-560069 (India)",0.0
+"cat__address_Sri Mahasharana Madivala Machideva Flyover, Madiwala, Bommanahalli, Bengaluru, Karnataka. Pin-560068 (India)",0.0
+"cat__address_Sri Narasimha Raj Wadiyar Road, Shoukath Mohalla, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Sri Narasimha Raj Wadiyar Road, Town Hall Junction, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Sri Narsimha Rao Road, Sri Narasimharaja Square, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Sri Narsimha Rao Road, Town Hall Junction, Nagartapete, Bengaluru, Karnataka. Pin-560002 (India)",0.0
+"cat__address_Sri Ramana Maharshi Road, Achaiah Chetty Layout, RMV Extension, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",0.0
+"cat__address_Sri Ramana Maharshi Road, Enayathulla Mehkri Circle, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",0.0
+"cat__address_Sri Ramana Maharshi Road, Mahalakshmi Mandir Circle, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",0.0
+"cat__address_Sri Ramana Maharshi Road, Palace Ground, Jayamahal, Bengaluru, Karnataka. Pin-560080 (India)",0.0
+"cat__address_Subramanyapura Road, PSTI Quarters, Banashankari Stage 2, Bengaluru, Karnataka. Pin-560078 (India)",0.0
+"cat__address_Subramanyapura Road, Sarbandapalya, Banashankari Stage 2, Bengaluru, Karnataka. Pin-560070 (India)",0.0
+"cat__address_Suranjan Das Road, Thimmaiah Reddy Colony, Jeevan Bima Nagar, Bengaluru, Karnataka. Pin-560075 (India)",0.0
+"cat__address_Trinity Church Road, Trinity Circle, Ashok Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Varthur Main Road, Gandhi Circle, Varthur Marattahalli, Bengaluru, Karnataka. Pin-560087 (India)",0.0
+"cat__address_Varthur Main Road, KSRTC Travel House Junction, Varthur Marattahalli, Bengaluru, Karnataka. Pin-560087 (India)",0.0
+"cat__address_Varthur Main Road, Varthur Marattahalli, Bengaluru, Karnataka. Pin-560087 (India)",0.0
+"cat__address_Varthuru Road, Deja View Homes, Nagavara Palya, CV Raman Nagar, Bengaluru, Karnataka. Pin-560093 (India)",0.0
+"cat__address_Vatal Nagaraj Road, Dhobi Ghat Junction, Rajaji Nagar, Bengaluru, Karnataka. Pin-560010 (India)",0.0
+"cat__address_Vidhan Vidhi Road, SG Balekundry Circle, Shivaji Nagar, Bengaluru, Karnataka. Pin-560001 (India)",0.0
+"cat__address_Wheeler Road, Sindhi Colony, Cox Town, Bengaluru, Karnataka. Pin-560005 (India)",0.0
+"cat__address_Whitefield Main Road, HBK Layout, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",0.0
+"cat__address_Whitefield Main Road, Hope Farm Circle, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",0.0
+"cat__address_Yeshwanthpura TTMC Bus Stand Road, Salarpuria Satva Luxuria, Malleshwaram West, Bengaluru, Karnataka. Pin-560055 (India)",0.0
+"cat__end_address_Outer Ring Road, CQAE Staff Quarters, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+cat__end_address_infrequent_sklearn,0.0
+cat__event_cause_Debris,0.0
+cat__event_cause_protest,0.0
+cat__event_cause_public_event,0.0
+cat__event_cause_road_conditions,0.0
+cat__event_cause_vip_movement,0.0
+cat__event_cause_infrequent_sklearn,0.0
+cat__start_datetime_2024-03-17 22:05:46+00,0.0
+cat__start_datetime_2024-04-06 08:13:39.437+00,0.0
+cat__start_datetime_infrequent_sklearn,0.0
+cat__end_datetime_2024-03-18 03:05:46+00,0.0
+cat__end_datetime_infrequent_sklearn,0.0
+cat__status_resolved,0.0
+cat__authenticated_no,0.0
+cat__authenticated_yes,0.0
+cat__modified_datetime_infrequent_sklearn,0.0
+cat__direction_north_west,0.0
+cat__direction_south,0.0
+cat__direction_south_west,0.0
+cat__direction_west,0.0
+cat__direction_infrequent_sklearn,0.0
+cat__veh_type_auto,0.0
+cat__veh_type_bmtc_bus,0.0
+cat__veh_type_heavy_vehicle,0.0
+cat__veh_type_ksrtc_bus,0.0
+cat__veh_type_lcv,0.0
+cat__veh_type_others,0.0
+cat__veh_type_private_bus,0.0
+cat__veh_type_taxi,0.0
+cat__veh_type_truck,0.0
+cat__veh_no_FKN00GL0740,0.0
+cat__corridor_Airport New South Road,0.0
+cat__corridor_Bannerghata Road,0.0
+cat__corridor_Bellary Road 1,0.0
+cat__corridor_Bellary Road 2,0.0
+cat__corridor_CBD 1,0.0
+cat__corridor_CBD 2,0.0
+cat__corridor_Hennur Main Road,0.0
+cat__corridor_Hosur Road,0.0
+cat__corridor_Magadi Road,0.0
+cat__corridor_ORR East 1,0.0
+cat__corridor_ORR East 2,0.0
+cat__corridor_ORR North 1,0.0
+cat__corridor_ORR North 2,0.0
+cat__corridor_ORR West 1,0.0
+cat__corridor_Old Airport Road,0.0
+cat__corridor_Old Madras Road,0.0
+cat__corridor_Varthur Road,0.0
+cat__corridor_West of Chord Road,0.0
+cat__priority_Low,0.0
+cat__cargo_material_Empty,0.0
+cat__cargo_material_Goods,0.0
+cat__cargo_material_Goods carried,0.0
+cat__cargo_material_Material,0.0
+cat__cargo_material_Materials,0.0
+cat__cargo_material_No,0.0
+cat__cargo_material_Yes,0.0
+cat__cargo_material_empty,0.0
+cat__cargo_material_goods,0.0
+cat__cargo_material_goods carried,0.0
+cat__cargo_material_infrequent_sklearn,0.0
+cat__reason_breakdown_Breakdown,0.0
+cat__reason_breakdown_Starting problem,0.0
+cat__reason_breakdown_break down,0.0
+cat__reason_breakdown_starting problem,0.0
+cat__reason_breakdown_infrequent_sklearn,0.0
+cat__created_date_infrequent_sklearn,0.0
+cat__police_station_Adugodi,0.0
+cat__police_station_Ashok Nagar,0.0
+cat__police_station_Banashankari,0.0
+cat__police_station_Banaswadi,0.0
+cat__police_station_Basavanagudi,0.0
+cat__police_station_Bellandur,0.0
+cat__police_station_Byatarayanapura,0.0
+cat__police_station_Chamarajpet,0.0
+cat__police_station_Chikkabanavara,0.0
+cat__police_station_Chikkajala,0.0
+cat__police_station_City Market,0.0
+cat__police_station_Cubbon Park,0.0
+cat__police_station_Devanahalli Airport,0.0
+cat__police_station_Electronic City,0.0
+cat__police_station_HAL Old Airport,0.0
+cat__police_station_HSR Layout,0.0
+cat__police_station_Halasur,0.0
+cat__police_station_Hebbala,0.0
+cat__police_station_Hennuru,0.0
+cat__police_station_High ground,0.0
+cat__police_station_J.P. Nagar,0.0
+cat__police_station_Jalahalli,0.0
+cat__police_station_Jayanagara,0.0
+cat__police_station_Jeevanbheemanagar,0.0
+cat__police_station_Jnanabharathi,0.0
+cat__police_station_K.G. Halli,0.0
+cat__police_station_K.S. Layout,0.0
+cat__police_station_Kamakshipalya,0.0
+cat__police_station_Kengeri,0.0
+cat__police_station_Kodigehalli,0.0
+cat__police_station_Madiwala,0.0
+cat__police_station_Magadi Road,0.0
+cat__police_station_Mahadevapura,0.0
+cat__police_station_Malleshwaram,0.0
+cat__police_station_Mico Layout,0.0
+cat__police_station_Peenya,0.0
+cat__police_station_Pulikeshinagar(F.Town),0.0
+cat__police_station_R.T. Nagar,0.0
+cat__police_station_Rajajinagar,0.0
+cat__police_station_Sadashivanagar,0.0
+cat__police_station_Sheshadripuram,0.0
+cat__police_station_Shivajinagar,0.0
+cat__police_station_Thalagattapura,0.0
+cat__police_station_Upparpet,0.0
+cat__police_station_V.V.Puram (C.Pet),0.0
+cat__police_station_Vijayanagara,0.0
+cat__police_station_Whitefield,0.0
+cat__police_station_Wilson Garden,0.0
+cat__police_station_Yelahanka,0.0
+cat__police_station_Yeshwanthpura,0.0
+cat__kgid_FKKG000000,0.0
+cat__kgid_FKKG000003,0.0
+cat__kgid_FKKG000004,0.0
+cat__kgid_FKKG000015,0.0
+cat__kgid_FKKG000018,0.0
+cat__kgid_FKKG000021,0.0
+cat__kgid_FKKG000022,0.0
+cat__kgid_FKKG000023,0.0
+cat__kgid_FKKG000026,0.0
+cat__kgid_FKKG000028,0.0
+cat__kgid_FKKG000029,0.0
+cat__kgid_FKKG000031,0.0
+cat__kgid_FKKG000034,0.0
+cat__kgid_FKKG000037,0.0
+cat__kgid_FKKG000039,0.0
+cat__kgid_FKKG000040,0.0
+cat__kgid_FKKG000042,0.0
+cat__kgid_FKKG000043,0.0
+cat__kgid_FKKG000045,0.0
+cat__kgid_FKKG000049,0.0
+cat__kgid_FKKG000050,0.0
+cat__kgid_FKKG000051,0.0
+cat__kgid_FKKG000052,0.0
+cat__kgid_FKKG000057,0.0
+cat__kgid_FKKG000059,0.0
+cat__kgid_FKKG000061,0.0
+cat__kgid_FKKG000063,0.0
+cat__kgid_FKKG000065,0.0
+cat__kgid_FKKG000066,0.0
+cat__kgid_FKKG000067,0.0
+cat__kgid_FKKG000068,0.0
+cat__kgid_FKKG000069,0.0
+cat__kgid_FKKG000071,0.0
+cat__kgid_FKKG000074,0.0
+cat__kgid_FKKG000076,0.0
+cat__kgid_FKKG000082,0.0
+cat__kgid_FKKG000083,0.0
+cat__kgid_FKKG000086,0.0
+cat__kgid_FKKG000087,0.0
+cat__kgid_FKKG000089,0.0
+cat__kgid_FKKG000092,0.0
+cat__kgid_FKKG000093,0.0
+cat__junction_VijayanagarBusStandJunction,0.0
+cat__kgid_FKKG000100,0.0
+cat__kgid_FKKG000103,0.0
+cat__kgid_FKKG000104,0.0
+cat__kgid_FKKG000105,0.0
+cat__junction_VeerasandraGateJunction,0.0
+cat__kgid_FKKG000108,0.0
+cat__kgid_FKKG000109,0.0
+cat__kgid_FKKG000119,0.0
+cat__kgid_FKKG000122,0.0
+cat__kgid_FKKG000125,0.0
+cat__kgid_FKKG000127,0.0
+cat__kgid_FKKG000129,0.0
+cat__kgid_FKKG000134,0.0
+cat__kgid_FKKG000135,0.0
+cat__kgid_FKKG000136,0.0
+cat__kgid_FKKG000141,0.0
+cat__kgid_FKKG000143,0.0
+cat__kgid_FKKG000145,0.0
+cat__kgid_FKKG000146,0.0
+cat__kgid_FKKG000148,0.0
+cat__kgid_FKKG000150,0.0
+cat__kgid_FKKG000151,0.0
+cat__kgid_FKKG000155,0.0
+cat__kgid_FKKG000161,0.0
+cat__kgid_FKKG000162,0.0
+cat__kgid_FKKG000163,0.0
+cat__kgid_FKKG000164,0.0
+cat__kgid_FKKG000165,0.0
+cat__kgid_FKKG000166,0.0
+cat__kgid_FKKG000167,0.0
+cat__kgid_FKKG000169,0.0
+cat__kgid_FKKG000170,0.0
+cat__kgid_FKKG000174,0.0
+cat__kgid_FKKG000175,0.0
+cat__kgid_FKKG000178,0.0
+cat__kgid_FKKG000179,0.0
+cat__kgid_FKKG000182,0.0
+cat__kgid_FKKG000186,0.0
+cat__kgid_FKKG000188,0.0
+cat__kgid_FKKG000189,0.0
+cat__kgid_FKKG000190,0.0
+cat__kgid_FKKG000195,0.0
+cat__kgid_FKKG000196,0.0
+cat__kgid_FKKG000197,0.0
+cat__kgid_FKKG000198,0.0
+cat__kgid_FKKG000200,0.0
+cat__kgid_FKKG000202,0.0
+cat__kgid_FKKG000203,0.0
+cat__kgid_FKKG000205,0.0
+cat__kgid_FKKG000207,0.0
+cat__kgid_FKKG000208,0.0
+cat__kgid_FKKG000211,0.0
+cat__kgid_FKKG000216,0.0
+cat__kgid_FKKG000217,0.0
+cat__kgid_FKKG000219,0.0
+cat__kgid_FKKG000221,0.0
+cat__kgid_FKKG000223,0.0
+cat__kgid_FKKG000225,0.0
+cat__kgid_FKKG000226,0.0
+cat__kgid_FKKG000230,0.0
+cat__kgid_FKKG000233,0.0
+cat__kgid_FKKG000236,0.0
+cat__kgid_FKKG000240,0.0
+cat__kgid_FKKG000244,0.0
+cat__kgid_FKKG000254,0.0
+cat__kgid_FKKG000257,0.0
+cat__kgid_FKKG000258,0.0
+cat__kgid_FKKG000259,0.0
+cat__kgid_FKKG000260,0.0
+cat__kgid_FKKG000261,0.0
+cat__kgid_FKKG000267,0.0
+cat__junction_SirsiCircle,0.0
+cat__kgid_FKKG000276,0.0
+cat__kgid_FKKG000277,0.0
+cat__kgid_FKKG000283,0.0
+cat__kgid_FKKG000284,0.0
+cat__kgid_FKKG000285,0.0
+cat__kgid_FKKG000288,0.0
+cat__kgid_FKKG000290,0.0
+cat__kgid_FKKG000291,0.0
+cat__junction_WilsonGarden10thCrossJunc,0.0
+cat__kgid_FKKG000296,0.0
+cat__kgid_FKKG000297,0.0
+cat__kgid_FKKG000298,0.0
+cat__kgid_FKKG000299,0.0
+cat__kgid_FKKG000300,0.0
+cat__kgid_FKKG000301,0.0
+cat__kgid_FKKG000302,0.0
+cat__kgid_FKKG000303,0.0
+cat__kgid_FKKG000308,0.0
+cat__kgid_FKKG000310,0.0
+cat__kgid_FKKG000311,0.0
+cat__kgid_FKKG000312,0.0
+cat__kgid_FKKG000321,0.0
+cat__kgid_FKKG000323,0.0
+cat__kgid_FKKG000324,0.0
+cat__kgid_FKKG000330,0.0
+cat__kgid_FKKG000334,0.0
+cat__kgid_FKKG000336,0.0
+cat__junction_YelhankaBypass,0.0
+cat__kgid_FKKG000338,0.0
+cat__kgid_FKKG000341,0.0
+cat__kgid_FKKG000343,0.0
+cat__kgid_FKKG000344,0.0
+cat__kgid_FKKG000345,0.0
+cat__kgid_FKKG000349,0.0
+cat__kgid_FKKG000351,0.0
+cat__junction_YelhankaCircle,0.0
+cat__kgid_FKKG000354,0.0
+cat__kgid_FKKG000356,0.0
+cat__junction_YeshwanthpuraCircle,0.0
+cat__kgid_FKKG000361,0.0
+cat__kgid_FKKG000363,0.0
+cat__kgid_FKKG000364,0.0
+cat__junction_toll gate mysore road,0.0
+cat__kgid_FKKG000370,0.0
+cat__kgid_FKKG000371,0.0
+cat__kgid_FKKG000373,0.0
+cat__kgid_FKKG000380,0.0
+cat__kgid_FKKG000381,0.0
+cat__kgid_FKKG000384,0.0
+cat__kgid_FKKG000385,0.0
+cat__kgid_FKKG000387,0.0
+cat__kgid_FKKG000388,0.0
+cat__kgid_FKKG000392,0.0
+cat__kgid_FKKG000393,0.0
+cat__kgid_FKKG000398,0.0
+cat__kgid_FKKG000406,0.0
+cat__kgid_FKKG000409,0.0
+cat__kgid_FKKG000411,0.0
+cat__kgid_FKKG000419,0.0
+cat__kgid_FKKG000420,0.0
+cat__kgid_FKKG000421,0.0
+cat__junction_infrequent_sklearn,0.0
+cat__kgid_FKKG000425,0.0
+cat__kgid_FKKG000429,0.0
+cat__kgid_FKKG000430,0.0
+cat__kgid_FKKG000433,0.0
+cat__kgid_FKKG000438,0.0
+cat__kgid_FKKG000439,0.0
+cat__kgid_FKKG000441,0.0
+cat__kgid_FKKG000444,0.0
+cat__kgid_FKKG000446,0.0
+cat__kgid_FKKG000447,0.0
+cat__kgid_FKKG000450,0.0
+cat__kgid_FKKG000451,0.0
+cat__kgid_FKKG000453,0.0
+cat__kgid_FKKG000459,0.0
+cat__kgid_FKKG000465,0.0
+cat__kgid_FKKG000471,0.0
+cat__kgid_FKKG000472,0.0
+cat__kgid_FKKG000473,0.0
+cat__kgid_FKKG000477,0.0
+cat__kgid_FKKG000480,0.0
+cat__kgid_FKKG000485,0.0
+cat__kgid_FKKG000486,0.0
+cat__kgid_FKKG000489,0.0
+cat__kgid_FKKG000496,0.0
+cat__kgid_FKKG000497,0.0
+cat__kgid_FKKG000498,0.0
+cat__kgid_FKKG000503,0.0
+cat__kgid_FKKG000506,0.0
+cat__kgid_FKKG000509,0.0
+cat__kgid_FKKG000510,0.0
+cat__kgid_FKKG000512,0.0
+cat__event_duration_bucket_day,0.0
+cat__kgid_FKKG000514,0.0
+cat__kgid_FKKG000516,0.0
+cat__kgid_FKKG000517,0.0
+cat__kgid_FKKG000519,0.0
+cat__kgid_FKKG000520,0.0
+cat__kgid_FKKG000524,0.0
+cat__kgid_FKKG000527,0.0
+cat__kgid_FKKG000534,0.0
+cat__kgid_FKKG000539,0.0
+cat__event_duration_bucket_extended,0.0
+cat__kgid_FKKG000544,0.0
+cat__event_duration_bucket_half_day,0.0
+cat__kgid_FKKG000550,0.0
+cat__kgid_FKKG000553,0.0
+cat__kgid_FKKG000559,0.0
+cat__kgid_FKKG000563,0.0
+cat__kgid_FKKG000565,0.0
+cat__kgid_FKKG000566,0.0
+cat__kgid_FKKG000569,0.0
+cat__kgid_FKKG000570,0.0
+cat__kgid_FKKG000574,0.0
+cat__kgid_FKKG000580,0.0
+cat__kgid_FKKG000581,0.0
+cat__kgid_FKKG000594,0.0
+cat__kgid_FKKG000598,0.0
+cat__kgid_FKKG000599,0.0
+cat__kgid_FKKG000601,0.0
+cat__kgid_FKKG000602,0.0
+cat__kgid_FKKG000609,0.0
+cat__kgid_FKKG000611,0.0
+cat__kgid_FKKG000613,0.0
+cat__kgid_FKKG000620,0.0
+cat__kgid_FKKG000623,0.0
+cat__kgid_FKKG000629,0.0
+cat__kgid_FKKG000630,0.0
+cat__kgid_FKKG000631,0.0
+cat__kgid_FKKG000632,0.0
+cat__kgid_FKKG000634,0.0
+cat__kgid_FKKG000635,0.0
+cat__kgid_FKKG000638,0.0
+cat__kgid_FKKG000640,0.0
+cat__kgid_FKKG000641,0.0
+cat__kgid_FKKG000653,0.0
+cat__kgid_FKKG000655,0.0
+cat__kgid_FKKG000657,0.0
+cat__kgid_FKKG000658,0.0
+cat__event_duration_bucket_long,0.0
+cat__kgid_FKKG000667,0.0
+cat__kgid_FKKG000675,0.0
+cat__kgid_FKKG000678,0.0
+cat__kgid_FKKG000681,0.0
+cat__kgid_FKKG000684,0.0
+cat__kgid_FKKG000685,0.0
+cat__kgid_FKKG000691,0.0
+cat__kgid_FKKG000692,0.0
+cat__kgid_FKKG000693,0.0
+cat__kgid_FKKG000696,0.0
+cat__kgid_FKKG000697,0.0
+cat__kgid_FKKG000704,0.0
+cat__kgid_FKKG000711,0.0
+cat__kgid_FKKG000714,0.0
+cat__kgid_FKKG000724,0.0
+cat__kgid_FKKG000730,0.0
+cat__kgid_FKKG000732,0.0
+cat__kgid_FKKG000734,0.0
+cat__kgid_FKKG000737,0.0
+cat__event_type_planned,0.0
+cat__kgid_FKKG000741,0.0
+"cat__address_1st Cross Road, Koramangala Water Tank Junction, Koramangala, Bengaluru, Karnataka. Pin-560034 (India)",0.0
+cat__kgid_FKKG000748,0.0
+cat__kgid_FKKG000749,0.0
+cat__kgid_FKKG000751,0.0
+cat__kgid_FKKG000761,0.0
+cat__kgid_FKKG000766,0.0
+cat__kgid_FKKG000769,0.0
+cat__kgid_FKKG000775,0.0
+cat__kgid_FKKG000779,0.0
+cat__kgid_FKKG000786,0.0
+cat__kgid_FKKG000787,0.0
+cat__kgid_FKKG000790,0.0
+cat__kgid_FKKG000795,0.0
+cat__kgid_FKKG000798,0.0
+cat__kgid_FKKG000800,0.0
+cat__kgid_FKKG000802,0.0
+cat__kgid_FKKG000806,0.0
+cat__kgid_FKKG000807,0.0
+cat__kgid_FKKG000808,0.0
+cat__kgid_FKKG000812,0.0
+cat__kgid_FKKG000814,0.0
+"cat__address_1st Main Road, Dena Bank Colony, Ganga Nagar, Bengaluru, Karnataka. Pin-560032 (India)",0.0
+cat__kgid_FKKG000822,0.0
+cat__kgid_FKKG000826,0.0
+cat__kgid_FKKG000835,0.0
+cat__kgid_FKKG000839,0.0
+cat__kgid_FKKG000840,0.0
+cat__kgid_FKKG000852,0.0
+cat__kgid_FKKG000857,0.0
+cat__kgid_FKKG000863,0.0
+cat__kgid_FKKG000865,0.0
+cat__kgid_FKKG000870,0.0
+cat__kgid_FKKG000874,0.0
+cat__kgid_FKKG000881,0.0
+cat__kgid_FKKG000882,0.0
+cat__kgid_FKKG000891,0.0
+cat__kgid_FKKG000892,0.0
+"cat__address_1st Main Road, Sri Vijayamaruthi Circle, Yeshwanthpur, Bengaluru, Karnataka. Pin-560022 (India)",0.0
+cat__kgid_FKKG000896,0.0
+cat__kgid_FKKG000897,0.0
+cat__kgid_FKKG000900,0.0
+cat__kgid_FKKG000903,0.0
+cat__kgid_FKKG000908,0.0
+cat__kgid_FKKG000913,0.0
+cat__kgid_FKKG000914,0.0
+cat__kgid_FKKG000921,0.0
+cat__kgid_FKKG000925,0.0
+cat__kgid_FKKG000929,0.0
+cat__kgid_FKKG000930,0.0
+cat__kgid_FKKG000934,0.0
+cat__kgid_FKKG000936,0.0
+cat__kgid_FKKG000940,0.0
+cat__kgid_FKKG000948,0.0
+cat__kgid_FKKG000949,0.0
+cat__kgid_FKKG000950,0.0
+cat__kgid_FKKG000952,0.0
+cat__kgid_FKKG000973,0.0
+cat__kgid_FKKG000974,0.0
+cat__kgid_FKKG000977,0.0
+cat__kgid_FKKG000983,0.0
+cat__kgid_FKKG000986,0.0
+cat__kgid_FKKG000991,0.0
+cat__kgid_FKKG000994,0.0
+cat__kgid_FKKG000997,0.0
+cat__kgid_FKKG000998,0.0
+cat__kgid_FKKG001000,0.0
+cat__kgid_FKKG001004,0.0
+cat__kgid_FKKG001010,0.0
+cat__kgid_FKKG001012,0.0
+cat__kgid_FKKG001016,0.0
+"cat__address_1st Main Road, Zero Tolerance Junction, KR Puram, Bengaluru, Karnataka. Pin-560049 (India)",0.0
+cat__kgid_FKKG001047,0.0
+cat__kgid_FKKG001060,0.0
+cat__kgid_FKKG001073,0.0
+cat__kgid_FKKG001074,0.0
+cat__kgid_FKKG001079,0.0
+cat__kgid_FKKG001090,0.0
+cat__kgid_FKKG001093,0.0
+cat__kgid_FKKG001094,0.0
+cat__kgid_FKKG001126,0.0
+cat__kgid_FKKG001129,0.0
+"cat__address_24th Main Road, Sarakki Agrahara, JP Nagar Phase 5, Bengaluru, Karnataka. Pin-560078 (India)",0.0
+cat__kgid_FKKG001145,0.0
+cat__kgid_FKKG001152,0.0
+cat__kgid_FKKG001167,0.0
+cat__kgid_FKKG001201,0.0
+cat__kgid_FKKG001204,0.0
+cat__kgid_FKKG001220,0.0
+cat__kgid_FKKG001223,0.0
+cat__kgid_FKKG001254,0.0
+cat__kgid_FKKG001279,0.0
+cat__kgid_FKKG001284,0.0
+cat__kgid_FKKG001291,0.0
+cat__kgid_FKKG001302,0.0
+cat__kgid_FKKG001306,0.0
+cat__kgid_FKKG001310,0.0
+cat__kgid_FKKG001352,0.0
+cat__kgid_FKKG001361,0.0
+cat__kgid_FKKG001378,0.0
+cat__kgid_FKKG001408,0.0
+cat__kgid_FKKG001422,0.0
+cat__kgid_FKKG001434,0.0
+cat__kgid_FKKG001486,0.0
+cat__kgid_FKKG001733,0.0
+"cat__address_2nd Main Road, Abdul Patel Syed Layout, Bhoopasandra, RMV Stage 2, Bengaluru, Karnataka. Pin-560094 (India)",0.0
+"cat__resolved_at_address_Yeshwanthpura TTMC Bus Stand Road, Salarpuria Satva Luxuria, Malleshwaram West, Bengaluru, Karnataka. Pin-560055 (India)",0.0
+cat__resolved_at_address_infrequent_sklearn,0.0
+"cat__address_46th Cross Road, Sri Aurobindo Circle, Jayanagar, Bengaluru, Karnataka. Pin-560041 (India)",0.0
+"cat__address_5th Main Road, Anandgiri Extension, Hebbal, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+cat__resolved_datetime_2023-11-10 07:21:41.463359+00,0.0
+cat__resolved_datetime_infrequent_sklearn,0.0
+"cat__address_BTS Bus Station Road, Old Mysore Road Junction, Seshadripuram, Bengaluru, Karnataka. Pin-560023 (India)",0.0
+cat__gba_identifier_Bengaluru East Corporation,0.0
+"cat__address_Bagaluru Main Road, Bagalur Cross Junction, Kattigenahalli, Bengaluru, Karnataka. Pin-560063 (India)",0.0
+cat__gba_identifier_Bengaluru South Corporation,0.0
+cat__gba_identifier_Bengaluru West Corporation,0.0
+cat__zone_Central Zone 1,0.0
+"cat__address_Bagaluru Main Road, Krishna Shelton, Kattigenahalli, Bengaluru, Karnataka. Pin-560063 (India)",0.0
+cat__zone_East Zone 1,0.0
+cat__zone_East Zone 2,0.0
+cat__zone_North Zone 1,0.0
+"cat__address_Bangalore University Road, Navami Landmark, Bangalore University, Jnana Bharathi, Bengaluru, Karnataka. Pin-560056 (India)",0.0
+cat__zone_South Zone 1,0.0
+cat__zone_South Zone 2,0.0
+cat__zone_West Zone 1,0.0
+cat__zone_West Zone 2,0.0
+cat__junction_A S CharStreet-MysoreRdJunc,0.0
+cat__junction_AgaraJunction,0.0
+cat__junction_AnandRaoJunction,0.0
+cat__junction_AnepalyaJunc,0.0
+cat__junction_AnilKumbleCircle,0.0
+cat__junction_ArakereGateJunc,0.0
+cat__junction_Arbindo Circle,0.0
+cat__junction_Ashoknagar Junction(ShoolayCircle),0.0
+cat__junction_AyyappaTempleJunc,0.0
+cat__junction_BEL Circle,0.0
+cat__junction_BMTCJunction-K H Road,0.0
+cat__junction_BTM16thMain-ORR Junc,0.0
+cat__junction_BagalurCrossJunc,0.0
+cat__junction_BanashankariBusStandJunc,0.0
+cat__junction_BangaloreBodyBuildersJunc,0.0
+cat__junction_BasaweshwaraCircle,0.0
+cat__junction_Batrayanapura(Amrutahalli)Junction,0.0
+cat__junction_BigBazaar(Whitefield)Junc,0.0
+cat__junction_BigBazaarJunction(OldMadrasRd),0.0
+cat__junction_BilekahalliJunc,0.0
+cat__junction_BinnyMillJunction,0.0
+cat__junction_BloodBankCircle,0.0
+cat__junction_Bommanahalli,0.0
+cat__junction_BucheryJunction,0.0
+cat__junction_CID-CarltonHouseJunc,0.0
+cat__junction_CMH Rd-AdarshTheaterJunc,0.0
+cat__junction_CMP GateJunc,0.0
+cat__kgid_FKKG000817,0.0
+cat__junction_CoffeeBoardJunc,0.0
+cat__junction_CommandoHospitalJunc,0.0
+cat__junction_DevangaHostelJunction,0.0
+cat__junction_Devasandra(k r puram),0.0
+cat__junction_Deverabeesanahalli-ORR Junc,0.0
+cat__junction_DhobiGhatJunc,0.0
+cat__junction_DomlurWaterTank,0.0
+cat__junction_Dr TCM RoyanRd near AmbedkarStatue,0.0
+cat__junction_ElectronicCityGate-2Junc,0.0
+"cat__address_Bannerghatta Main Road, Arekere Gate Junction, Arakere, Bengaluru, Karnataka. Pin-560076 (India)",0.0
+cat__junction_FTI Junction(KanteeravaStudio),0.0
+cat__junction_GokuldasImagesJunc,0.0
+cat__junction_GoruguntepalyaJunc,0.0
+cat__junction_HainsJunc,0.0
+cat__junction_HebbalFlyoverJunc,0.0
+cat__junction_HennurRd-DavisRdJunction,0.0
+cat__junction_HennurRoad-ORR Junc,0.0
+cat__junction_HesaraghattaJunction,0.0
+cat__junction_HoodiJunction,0.0
+cat__junction_HopefarmJunction,0.0
+cat__junction_HoramavuJunction,0.0
+cat__junction_HudsonCircle,0.0
+cat__junction_HulimaveRd-BanneraghattaRdJunc,0.0
+cat__junction_ISRO Junction-Airport rd,0.0
+cat__junction_IbblurJunction',0.0
+cat__junction_IndianExpressJunction,0.0
+cat__junction_JP Nagar 15th cross junction,0.0
+cat__junction_JP Nagar 9th cross-24th main jn,0.0
+cat__junction_JakkurCrossJunction,0.0
+cat__junction_JalahalliCross(SM Circle),0.0
+cat__junction_JayadevaHospitalJunc,0.0
+cat__junction_K H Road-SiddaiahRdJunc(BMTC-BigBazaar),0.0
+cat__junction_K R Circle,0.0
+cat__junction_K R MarketJunction,0.0
+cat__junction_KIMCO Junction,0.0
+cat__junction_KadirenahalliJunction,0.0
+cat__junction_Kadubeesanahalli-ORR Junc,0.0
+cat__junction_KanakapuraRd-RingRdJunction,0.0
+cat__junction_KarnatakaBhavanJunction,0.0
+cat__junction_KatriguppeJunction,0.0
+cat__junction_KhodaysCircle(DV UrsCircle),0.0
+cat__junction_KodigehalliCross,0.0
+cat__junction_KogilluCrossJunc,0.0
+cat__junction_KoramangalaWaterTankJunc,0.0
+cat__junction_KrishnaFlourMill,0.0
+cat__junction_KundanahalliGateJunc,0.0
+cat__junction_LRDE Junction,0.0
+cat__junction_LalbaghMainGateJunc,0.0
+cat__junction_LeprosyhospitalJunc,0.0
+cat__junction_MC Circle,0.0
+cat__junction_MICO Bande,0.0
+cat__junction_MS RamaiahJunc(TollGate),0.0
+cat__junction_MaratahalliBridgeJunc,0.0
+cat__junction_Marigowda-TavarkereRdJunc,0.0
+cat__junction_MayohallJunction,0.0
+cat__junction_MeenakshiMallJunc,0.0
+"cat__address_Bannerghatta Main Road, Bilekahalli Layout, Bilekahalli, Bengaluru, Karnataka. Pin-560076 (India)",0.0
+cat__junction_MinskSquare(CTO Junction),0.0
+"cat__address_Bannerghatta Main Road, Hulimavu, Bengaluru, Karnataka. Pin-560076 (India)",0.0
+cat__junction_MysoreRd-RingRdJunc(Nayandanahallii),0.0
+cat__junction_N R SquareJunc,0.0
+cat__junction_NaganathapuraJunction,0.0
+cat__junction_Nagarbhavi,0.0
+cat__junction_Nagavara-ORR Junction,0.0
+cat__junction_OldMadrasRd-80FeetRdJunc,0.0
+cat__junction_OldMadrasRd-Indranagar100ftRdJunc,0.0
+cat__junction_OldMadrasRd-NGEF Junc,0.0
+cat__junction_OperaHouseJunc,0.0
+cat__junction_PeenyaPoliceStation,0.0
+cat__junction_PlatformRdJunction,0.0
+cat__junction_PoliceCornerJunc,0.0
+cat__junction_PoliceTimmaiahCircle(GPO),0.0
+cat__junction_PrasannaJunction,0.0
+cat__junction_PurnimaTheaterJunc,0.0
+cat__junction_QueensStatueCircle,0.0
+cat__junction_RRR(Okalipuram)Junction,0.0
+cat__junction_Rajajinagar19thMainJunc,0.0
+cat__junction_RajeshwariJunc,0.0
+cat__junction_RamaiahCircle-UlsoorPoliceStation,0.0
+cat__junction_RamamurthyNagarJunction,0.0
+cat__junction_Richmond circle jn,0.0
+cat__junction_Ring road-Near Kengunte Junction,0.0
+cat__junction_RingRoad-UllalJunction,0.0
+cat__junction_SRS Peenya Junc,0.0
+cat__junction_SadahalliGateJunc(AirportRd),0.0
+cat__junction_SadashivnagarJunc,0.0
+cat__junction_SagarHospitalJunc,0.0
+cat__junction_SandeepUnnikrishnan-Yelhanka,0.0
+cat__junction_SantheCircle,0.0
+cat__junction_SarjapurRd-St JohnsRdJunc,0.0
+"cat__address_Bannerghatta Main Road, IIM Professors Quarters, Indian Institute of Management, Bengaluru, Karnataka. Pin-560076 (India)",0.0
+cat__junction_ShantalaJunction,0.0
+cat__junction_ShivajiTalkiesJunc,0.0
+cat__junction_Shivajinagar(BRV)Junction,0.0
+cat__junction_ShivandaCircle,0.0
+cat__junction_Shivashankara circle,0.0
+cat__junction_SiddalingaiahCircle,0.0
+cat__junction_SiddapuraJunction,0.0
+cat__junction_SilkBoardJunc,0.0
+cat__junction_SindhiColonyJunction,0.0
+"cat__address_Bannerghatta Main Road, Kalena Agrahara, Bengaluru, Karnataka. Pin-560076 (India)",0.0
+"cat__address_Bannerghatta Main Road, Mantri Elegance Shopping Mall, BTM Layout Stage 2, Bengaluru, Karnataka. Pin-560076 (India)",0.0
+"cat__address_Bannerghatta Main Road, Mantri Elite, JP Nagar Phase 4, Bengaluru, Karnataka. Pin-560078 (India)",0.0
+"cat__address_Bannerghatta Main Road, Pride Regalia Apartment, Hulimavu, Bengaluru, Karnataka. Pin-560076 (India)",0.0
+num__resolved_at_latitude,0.0
+num__resolved_at_longitude,0.0
+"cat__address_Bannerghatta Main Road, Sagar Apollo Junction, Sadduguntepalya, Bengaluru, Karnataka. Pin-560029 (India)",0.0
+"cat__address_Basavanapura Road, Sri Manjunatha Layout, KR Puram, Bengaluru, Karnataka. Pin-560049 (India)",0.0
+"cat__address_Begur Main Road, Alpine Park Apartment, Bommanahalli, Bengaluru, Karnataka. Pin-560068 (India)",0.0
+"cat__address_Bellary Road, Bagalur Cross Junction, Kattigenahalli, Bengaluru, Karnataka. Pin-560063 (India)",0.0
+"cat__address_Bellary Road, CBI Quarters, KGH Layout, Ganga Nagar, Bengaluru, Karnataka. Pin-560032 (India)",0.0
+"cat__address_Bellary Road, Century Horizon, Yashoda Nagar, Yelahanka, Bengaluru, Karnataka. Pin-560065 (India)",0.0
+"cat__address_Bellary Road, Concorde Mayfair, KHB Colony, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Daffodils, Jakkuru, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Embassy Business Hub, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",0.0
+"cat__address_Bellary Road, Embassy One, Ganga Nagar, Bengaluru, Karnataka. Pin-560032 (India)",0.0
+"cat__address_Bellary Road, Esteem Mall, Hebbal Kempapura, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+cat__junction_Srigandakaval,0.0
+cat__junction_StateBankofMysoreJunc,0.0
+cat__junction_SubbannaJunction,0.0
+"cat__address_Bellary Road, Godrej Platinum, Hebbal Kempapura, Bengaluru, Karnataka. Pin-560024 (India)",0.0
+cat__junction_Sumanhalli,0.0
+cat__junction_TataInstituteCircle,0.0
+cat__junction_TownhallJunction,0.0
+cat__junction_TrinityCircle,0.0
+cat__junction_TumkurRdMarappanapalyaJunc,0.0
+cat__junction_TyagiHengalvarayaJunc(DickensonRd),0.0
+cat__junction_UlsoorGateJunc,0.0
+cat__junction_UniversityJunc(Janabharti),0.0
+cat__junction_UttarahalliJunction,0.0
+"cat__junction_VeerannapalyaJunction(BEL,HO)",0.0
+cat__junction_Chokasandra (Tumkur road),0.0
