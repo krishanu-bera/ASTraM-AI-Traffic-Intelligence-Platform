@@ -117,8 +117,17 @@ def get_data() -> pd.DataFrame:
 
 @st.cache_resource(show_spinner="Training or loading congestion model...")
 def get_model_bundle():
-    if not MODEL_PATH.exists():
-        train(DATA_PATH, MODEL_PATH.parent, n_iter=2)
+    MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
+    if MODEL_PATH.exists():
+        try:
+            return joblib.load(MODEL_PATH)
+        except Exception as exc:
+            st.warning(
+                "The saved model was built in a different Python environment, "
+                "so the app is retraining it for this deployment."
+            )
+            st.caption(f"Model reload detail: {type(exc).__name__}")
+    train(DATA_PATH, MODEL_PATH.parent, n_iter=2)
     return joblib.load(MODEL_PATH)
 
 
